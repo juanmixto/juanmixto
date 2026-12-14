@@ -1,8 +1,8 @@
 ### Hi, I'm Juan 👋
 
-**Engineering Manager** · Agile delivery & AI-enabled automation · 4 years in Norwegian tech (Sportradar, Initial Force) · Based in Alicante, Spain — remote across EU/Nordics.
+**Engineering Manager** · Software delivery for large-scale platforms · 4 years in Norwegian tech (Sportradar, Initial Force) · Based in Alicante, Spain — remote across the EU.
 
-I lead engineering teams and make delivery predictable. In my spare time I build the automation I like to bring to teams.
+I lead distributed software teams in large organisations and make their delivery predictable. In my spare time I build the software and automation I like to bring to teams.
 
 **What I run at home (private repos, write-ups on request)**
 - **Self-hosted platform**: a 3-node Proxmox cluster, ~30 Docker services, off-site backups with weekly verification.
@@ -14,6 +14,6 @@ I lead engineering teams and make delivery predictable. In my spare time I build
 - [`homelab-edge-watchdog`](https://github.com/juanmixto/homelab-edge-watchdog): an external watchdog on GitHub Actions for my public endpoints.
 - Earlier ROS and self-driving work from university (Pioneer 3-AT, Xsens IMU drivers, lane finding).
 
-**Background**: Industrial Engineer (UPM / TU Darmstadt) + Executive MBA · Spanish (native), English & German (C1), Norwegian (B1)
+**Background**: Industrial Engineer (UPM / TU Darmstadt) + Executive MBA · Spanish (native), English & German (C1), Norwegian
 
 [LinkedIn](https://www.linkedin.com/in/juanortegasaceda) · [Website](https://mypage.feldescloud.com)
